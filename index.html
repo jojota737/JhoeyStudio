@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1712">
+  <meta name="description" content="JhoeyStudio cria sites modernos, rápidos e adaptados para celular para pequenos negócios.">
+  <title>JhoeyStudio — Seu negócio merece estar online</title>
+  <style>
+    :root{--bg:#08130f;--panel:#102019;--panel2:#14291f;--text:#f3f7f3;--muted:#a9b9ae;--green:#8be0a4;--green2:#3aa86a;--line:rgba(193,230,202,.14)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#173a29 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    header{padding:22px 0;border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:-.04em;font-size:1.25rem}.brand span{color:var(--green)}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--green)}
+    .hero{padding:92px 0 76px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--green);font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;font-weight:750}.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 16px var(--green)}
+    h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.02;letter-spacing:-.065em;margin:20px 0}.hero h1 em{font-style:normal;color:var(--green)}.lead{font-size:1.1rem;color:var(--muted);max-width:570px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:10px;font-weight:750;border:1px solid var(--line);transition:.2s}.btn.primary{background:var(--green);color:#092015;border-color:var(--green)}.btn:hover{transform:translateY(-2px)}.btn.secondary:hover{border-color:var(--green);color:var(--green)}
+    .visual{background:linear-gradient(145deg,#183b29,#0d1b14);border:1px solid rgba(139,224,164,.22);border-radius:24px;padding:22px;box-shadow:0 30px 90px #0006;transform:rotate(1deg)}.browser{background:#f4f7f4;border-radius:14px;overflow:hidden;color:#14251b}.browserbar{height:34px;background:#e4ebe5;display:flex;align-items:center;gap:6px;padding:0 12px}.browserbar i{width:7px;height:7px;border-radius:50%;background:#9eafa3}.mock{padding:26px 22px 30px;min-height:260px}.mock small{color:#43815b;font-weight:800;letter-spacing:.12em}.mock h2{font-size:2rem;line-height:1.05;margin:14px 0}.mock p{color:#637268;font-size:.82rem}.mockline{height:9px;background:#dce8de;border-radius:9px;margin:9px 0;width:80%}.mockline.short{width:55%}.mockbutton{margin-top:20px;background:#173d28;color:white;border-radius:7px;padding:9px 13px;display:inline-block;font-size:.75rem;font-weight:700}
+    section{padding:70px 0}.sectionhead{max-width:650px;margin-bottom:32px}.kicker{color:var(--green);font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;font-weight:800}h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.05em;line-height:1.1;margin:10px 0 14px}.sectionhead p,.card p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:24px}.ico{font-size:1.45rem}.card h3{margin:12px 0 6px}.card p{font-size:.94rem;margin:0}
+    .pricebox{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;background:linear-gradient(120deg,#173b29,#102219);border:1px solid rgba(139,224,164,.3);border-radius:22px;padding:34px}.price{font-size:clamp(3rem,6vw,4.5rem);font-weight:850;letter-spacing:-.07em;color:var(--green);line-height:1}.price small{font-size:.9rem;color:var(--muted);letter-spacing:0;font-weight:500}.pricebox p{color:var(--muted);margin-bottom:0}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.stepnum{color:var(--green);font-size:.8rem;font-weight:850;letter-spacing:.1em}.step h3{margin:9px 0 4px}.step p{color:var(--muted);font-size:.92rem}
+    .contact{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:40px;text-align:center}.contact p{color:var(--muted);max-width:540px;margin:0 auto 24px}footer{padding:28px 0;color:#81958a;border-top:1px solid var(--line);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:65px 0 48px;gap:32px}.visual{max-width:500px}.grid,.steps{grid-template-columns:1fr}.pricebox{grid-template-columns:1fr;padding:26px}.contact{padding:30px 20px}section{padding:54px 0}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav"><a class="brand" href="#">Jhoey<span>Studio</span></a><nav class="navlinks"><a href="#servicos">Serviços</a><a href="#processo">Como funciona</a><a href="#contato">Contato</a></nav><a class="btn secondary" href="https://www.instagram.com/jhoeystudio/" target="_blank" rel="noopener">Instagram ↗</a></div></header>
+  <main>
+    <div class="wrap hero">
+      <div><div class="eyebrow"><span class="dot"></span> Presença digital para pequenos negócios</div><h1>Seu negócio merece estar <em>online.</em></h1><p class="lead">Criamos sites modernos, profissionais e adaptados para celular, para apresentar seu negócio e facilitar o contato com seus clientes.</p><div class="actions"><a class="btn primary" href="#contato">Quero meu site</a><a class="btn secondary" href="#servicos">Conhecer serviços</a></div></div>
+      <div class="visual" aria-label="Exemplo ilustrativo de um site"><div class="browser"><div class="browserbar"><i></i><i></i><i></i></div><div class="mock"><small>SEU NEGÓCIO</small><h2>Uma presença<br>que impressiona.</h2><p>Mostre seus produtos, serviços e formas de contato em um só lugar.</p><div class="mockline"></div><div class="mockline short"></div><span class="mockbutton">Entre em contato →</span></div></div></div>
+    </div>
+    <section id="servicos"><div class="wrap"><div class="sectionhead"><div class="kicker">O que fazemos</div><h2>Seu site, do jeito que seu negócio precisa.</h2><p>Uma apresentação clara da sua marca, pensada para funcionar bem em telas grandes e pequenas.</p></div><div class="grid">
+      <article class="card"><div class="ico">✦</div><h3>Design profissional</h3><p>Visual atual, organizado e alinhado à identidade do seu negócio.</p></article>
+      <article class="card"><div class="ico">▣</div><h3>Adaptado para celular</h3><p>Layout responsivo para seus clientes navegarem pelo celular ou computador.</p></article>
+      <article class="card"><div class="ico">↗</div><h3>Contato facilitado</h3><p>Links e informações para o cliente encontrar você com facilidade.</p></article>
+    </div></div></section>
+    <section><div class="wrap"><div class="pricebox"><div><div class="kicker">Preço simples e transparente</div><h2>Um site profissional para começar.</h2><p>Entre em contato para explicar o que seu negócio precisa e combinar os detalhes do projeto.</p></div><div class="price">R$ 200<small><br>valor por site</small></div></div></div></section>
+    <section id="processo"><div class="wrap"><div class="sectionhead"><div class="kicker">Como funciona</div><h2>Do primeiro contato à publicação.</h2></div><div class="steps">
+      <div class="step"><div class="stepnum">01 — CONVERSA</div><h3>Entendemos sua ideia</h3><p>Você conta sobre seu negócio, seus objetivos e o que precisa mostrar no site.</p></div>
+      <div class="step"><div class="stepnum">02 — CRIAÇÃO</div><h3>Montamos seu site</h3><p>Desenvolvemos uma página com visual profissional e conteúdo alinhado ao seu negócio.</p></div>
+      <div class="step"><div class="stepnum">03 — ENTREGA</div><h3>Revisão e publicação</h3><p>Você confere o resultado e combinamos a publicação do projeto.</p></div>
+    </div></div></section>
+    <section id="contato"><div class="wrap"><div class="contact"><div class="kicker">Vamos conversar?</div><h2>Seu próximo site começa aqui.</h2><p>Chame o JhoeyStudio pelo Instagram e conte um pouco sobre seu negócio. Vamos conversar sobre seu projeto.</p><a class="btn primary" href="https://www.instagram.com/jhoeystudio/" target="_blank" rel="noopener">Falar pelo Instagram ↗</a></div></div></section>
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year">2026</span> JhoeyStudio. Todos os direitos reservados.</span><span>Feito para colocar negócios no mundo digital.</span></div></footer>
+</body>
+</html>
